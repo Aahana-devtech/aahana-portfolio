@@ -1,0 +1,91 @@
+body{
+    background-color: #f5f7fa;
+    font-family:Arial, sans-serif ;
+    color: #333;
+}
+.button{
+    background-color: #ec4899;
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    font-size: 16px;
+    margin: 5px;
+    border-radius: 20px;
+}
+.button:hover{
+    transform: scale(1.05);
+}
+.ul{
+    line-height: 1.8;
+}
+h1{
+    text-align: center;
+    color: #ff1493;
+    animation: fadeIn 2s;
+}
+    @keyframes fadeIn{
+        from{
+        opacity:0;
+    }
+    to{
+        opacity: 1;
+    }
+    }
+}
+h2{
+    color: #ec4;
+}
+h3{
+    color: #1976d2;
+}
+p{
+    text-align: center;
+}
+div{
+    background-color: white;
+    padding: 20px;
+    border-radius: 15px;
+    margin-top: 20px;
+}
+nav{
+    text-align: center;
+    background-color: #e9d5ff;
+    padding: 15px;
+    border-radius: 15px;
+}
+nav a{
+    gap: 20px;
+    text-decoration: none;
+    color: black;
+    margin: 0 15px;
+    margin-right: 20px;
+    font-weight:bold ;
+}
+nav a:hover{
+    color: hotpink;
+}
+footer{
+    text-align: center;
+    margin-top: 30px;
+    padding: 15px;
+}
+.container{
+    background-color: white;
+    width: 80%;
+    margin: 30px,auto;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0, 1);
+}
+.project-card{
+    background-color:#f8f4ff;
+    padding: 20px;
+    margin: 20px 0;
+    margin-top: 15px;
+    border-radius: 15px;
+}
+h4{
+    color: #2563eb;
+}
+

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>About myself</title>
+    
+</head>
+<body>
+   <div class="container">
+    <nav>
+        <a href="# Home">Home</a>
+        <a href="# Skills">Skill</a>
+        <a href="# Project">Project</a>
+        <a href="# Contact">Contact</a>
+    </nav>
+    <h1>I am Aahana</h1>
+    <p>Aspiring Developer|Writer| Learner</p>
+    <h2>I am a engineering student</h2>
+    <p> I live in India , 
+        Iam pursuing my degree from Bhopal University.
+    I am in 3rd year of my degree. i am interested in web development and mobile app development. I have done some projects 
+    in these fields and I am looking forward to learn more and gain experience in these areas.     
+</p>
+<button> contact me</button>
+<button> view my project</button>
+<h3> skills </h3>
+<P> I am passionate about technology , web development ,creative writing nd continous learning.
+    i enjoy building projects , exploring new ideas and improving my skill everyday.
+</P>
+<ul>
+    <li> HTML </li>
+    <li> CSS </li>
+    <li> JavaScript </li>
+    <li> content-writing </li>
+<li> problem-solving </li>   
+<li>poetry</li>
+<li> public speaking </li>
+</ul>
+<h4> My goals</h4>
+<p> My goal is to become a successful web developer and mobile app developer. I want to work on exciting projects and 
+    contribute to the tech community. I also want to continue learning and improving my skills in these areas. 
+    In the long term, I hope to start my own tech company and create innovative solutions that can make a positive impact 
+    on people's lives.</p>
+    <div class="project-card">
+<P><strong> personal portfolio website</strong></P>
+<P>Designed and developed using html and css</P>
+</div>
+<div class="project-card">
+<P><strong>Amazon clone</strong></P>
+<P>Learning projects to understand web development fundamentals</P>
+</div>
+<P>E-mail-aahantiwari@xyz</P>
+</div>
+<footer>
+    <P>&copy;2026 Aahana.All Rights
+        Reserved.</P>
+</footer>
+</body>
+</html>
